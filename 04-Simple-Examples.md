@@ -62,7 +62,7 @@ You will need to paste it into the script of the game object added in the previo
 
 ![image](https://github.com/andrasdaradici/ezrp/assets/90605554/d68fbebf-7c2f-4d1c-9956-823a4ea7a433)
 
-## Step 2A - Static RichPresence
+## Step 3 - A - Static RichPresence
 
 5A - Setting up the Static RichPresence.
 
@@ -70,45 +70,7 @@ From the two options that appeared, tick the checkbox next to "Static RichPresen
 
 ![image](https://github.com/andrasdaradici/ezrp/assets/90605554/aa967ebf-6977-41bf-869c-2717c4a7c5b1)
 
-6A - Input the details that you want displayed. 
-
-Example:
-
-![image](https://github.com/andrasdaradici/ezrp/assets/90605554/e41d4132-f74b-487a-96db-4c16f9ee51bd)
-
-When you enter play mode, it should change from "Not connected" to "Connected" and it should look like this in Discord. If there are any errors they will appear.
-
-![image](https://github.com/andrasdaradici/ezrp/assets/90605554/00ff2e64-49eb-4ec8-81fa-fbaeb9c978d2)
-
-7A - Adding images.
-
-Back to the Discord Developer Portal webpage. Here, on the left sidebar, you will have to click "Rich Presence".
-
-![image](https://github.com/andrasdaradici/ezrp/assets/90605554/53af1b0e-7319-4376-a55f-0c6521fc1c90)
-
-Once you click on it you should see this
-
-![image](https://github.com/andrasdaradici/ezrp/assets/90605554/92887eb0-bedb-4c19-b7f1-ee8768478017)
-
-Here, you will click "Add Image(s)" and you will upload the image that you want to display. For this example, I am going to upload the logo of the asset.
-
-![image](https://github.com/andrasdaradici/ezrp/assets/90605554/adeb4e37-98ca-4df9-a650-5b9a5222edcb)
-
-After uploading the image you will have to give it a key, basically the name of the image, and then press "Save Changes".
-
-Back to Unity, on the RichPresence, you will have to input the key (name) of the image you just uploaded.
-
-![image](https://github.com/andrasdaradici/ezrp/assets/90605554/7c9e587a-da45-46c2-8aa5-c49dd3cfbd1d)
-
-If you want to have some text while you hover over it just type the text you want into the "Large Image Text" field.  
-
-![image](https://github.com/andrasdaradici/ezrp/assets/90605554/0ef3fbd5-a8fe-4fe2-98ce-198c8ec33db1)
-
-Press play, and check your Discord profile, and the image is there!
-
-![image](https://github.com/andrasdaradici/ezrp/assets/90605554/193abdd3-09b9-4c67-aea0-139e6f43d418)
-
-## Step 2B - Scene-Based RichPresence
+## Step 3 - B - Scene-Based RichPresence
 
 5B - Scene-Based RichPresence.
 
@@ -136,6 +98,8 @@ When you select the object you just created you should see this in the "Inspecto
 
 Here, you will input the details, state, etc of the RichPresence.
 
+If you want to know how to add custom images to the RichPresence check out step 6.
+
 In the example case, I made one for the "Main Menu" and one for "Level 1" and they look like this.
 
 ![image](https://github.com/andrasdaradici/ezrp/assets/90605554/44c6276e-50a4-47bb-8fe3-2adfa97e8cbe)
@@ -161,6 +125,46 @@ So in my case, when I'm in the main menu it will display the data from the main 
 
 ![image](https://github.com/andrasdaradici/ezrp/assets/90605554/0ff0775a-968c-464e-9905-76f043b3f40b)
 ![image](https://github.com/andrasdaradici/ezrp/assets/90605554/521685bd-b44f-4797-9d74-db72840a80b6)
+
+6 - Input the details that you want displayed. 
+
+For this and the following step I will be using the RichPresence object I created back in step 5A.
+
+Example:
+
+![image](https://github.com/andrasdaradici/ezrp/assets/90605554/e41d4132-f74b-487a-96db-4c16f9ee51bd)
+
+When you enter play mode, it should change from "Not connected" to "Connected" and it should look like this in Discord. If there are any errors they will appear.
+
+![image](https://github.com/andrasdaradici/ezrp/assets/90605554/00ff2e64-49eb-4ec8-81fa-fbaeb9c978d2)
+
+7 - Adding images.
+
+Back to the Discord Developer Portal webpage. Here, on the left sidebar, you will have to click "Rich Presence".
+
+![image](https://github.com/andrasdaradici/ezrp/assets/90605554/53af1b0e-7319-4376-a55f-0c6521fc1c90)
+
+Once you click on it you should see this
+
+![image](https://github.com/andrasdaradici/ezrp/assets/90605554/92887eb0-bedb-4c19-b7f1-ee8768478017)
+
+Here, you will click "Add Image(s)" and you will upload the image that you want to display. For this example, I am going to upload the logo of the asset.
+
+![image](https://github.com/andrasdaradici/ezrp/assets/90605554/adeb4e37-98ca-4df9-a650-5b9a5222edcb)
+
+After uploading the image you will have to give it a key, basically the name of the image, and then press "Save Changes".
+
+Back to Unity, on the RichPresence, you will have to input the key (name) of the image you just uploaded.
+
+![image](https://github.com/andrasdaradici/ezrp/assets/90605554/7c9e587a-da45-46c2-8aa5-c49dd3cfbd1d)
+
+If you want to have some text while you hover over it just type the text you want into the "Large Image Text" field.  
+
+![image](https://github.com/andrasdaradici/ezrp/assets/90605554/0ef3fbd5-a8fe-4fe2-98ce-198c8ec33db1)
+
+Press play, and check your Discord profile, and the image is there!
+
+![image](https://github.com/andrasdaradici/ezrp/assets/90605554/193abdd3-09b9-4c67-aea0-139e6f43d418)
 
 9 - Other functions.
 There's also this this toggle at the bottom of the script, you can enable it to show how much time a player spent in the game since they opened it.
