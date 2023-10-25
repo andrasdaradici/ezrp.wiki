@@ -69,4 +69,5 @@ B: Using Scene-Based RichPresence (For this you will need to add a `using UnityE
 
 That's it for this example.
 
+
 ## Example 2 - Adding game invites (SOON)
