@@ -20,3 +20,5 @@ If you find any bugs in the code please do report them.
 [Step 3 - B - Scene-Based RichPresence](https://github.com/andrasdaradici/ezrp/wiki/04-Simple-Examples#step-3---b---scene-based-richpresence)
 
 ## [Advanced Examples](https://github.com/andrasdaradici/ezrp/wiki/05-Advanced-Examples)
+
+[Example 1 - Showing player data in the RichPresence](https://github.com/andrasdaradici/ezrp/wiki/05-Advanced-Examples#example-1---showing-player-data-in-the-richpresence)
