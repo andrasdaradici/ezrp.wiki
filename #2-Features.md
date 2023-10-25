@@ -1,4 +1,3 @@
-# Features
 **Available**
 - Simple static RichPresence
 - Scene-Based RichPresence (Data changes based on the scene that you are currently on)
