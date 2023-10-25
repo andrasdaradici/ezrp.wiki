@@ -18,3 +18,5 @@ If you find any bugs in the code please do report them.
 [Step 3 - A - Static RichPresence](https://github.com/andrasdaradici/ezrp/wiki/04-Simple-Examples#step-3---a---static-richpresence)
 
 [Step 3 - B - Scene-Based RichPresence](https://github.com/andrasdaradici/ezrp/wiki/04-Simple-Examples#step-3---b---scene-based-richpresence)
+
+##  Advanced Examples
