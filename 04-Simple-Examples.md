@@ -1,6 +1,6 @@
 NOTE: The examples shown here are very simple, you can do much more complicated stuff also with it, see section #5
 
-## Step 1 - Creating an application on the Discord Developer Website.
+## Step 1 - Creating an application on the Discord Developer Website
 1 - Search for the [Discord Developer Portal](https://discord.com/developers/applications)
 
 ![image](https://github.com/andrasdaradici/ezrp/assets/90605554/12d7126c-36f5-40d4-b3d0-88bdd16febcb)
