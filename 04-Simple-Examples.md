@@ -62,7 +62,9 @@ You will need to paste it into the script of the game object added in the previo
 
 ![image](https://github.com/andrasdaradici/ezrp/assets/90605554/d68fbebf-7c2f-4d1c-9956-823a4ea7a433)
 
-5A - Static RichPresence.
+## Step 2A - Static RichPresence
+
+5A - Setting up the Static RichPresence.
 
 From the two options that appeared, tick the checkbox next to "Static RichPresence" and then it should look like this
 
@@ -105,6 +107,8 @@ If you want to have some text while you hover over it just type the text you wan
 Press play, and check your Discord profile, and the image is there!
 
 ![image](https://github.com/andrasdaradici/ezrp/assets/90605554/193abdd3-09b9-4c67-aea0-139e6f43d418)
+
+## Step 2B - Scene-Based RichPresence
 
 5B - Scene-Based RichPresence.
 
